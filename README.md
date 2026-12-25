@@ -1,4 +1,4 @@
-# agent-skills
+# zhao-skills
 
 个人通用 Agent Skills 合集，适用于 Codex、Claude Code、Gemini / Antigravity、OpenCode、Cursor 等编码智能体。设计原则为**精简、去重、渐进披露**（核心规则保持紧凑，细则按需加载）。
 
@@ -15,13 +15,13 @@
 ### 方式一：使用 `skills` CLI（推荐）
 
 ```bash
-npx skills add ZhaoJun233/agent-skills
+npx skills add ZhaoJun233/zhao-skills
 ```
 
 ### 方式二：手动克隆并链接到全局目录
 
 ```bash
-git clone https://github.com/ZhaoJun233/agent-skills.git
+git clone https://github.com/ZhaoJun233/zhao-skills.git
 ```
 
 将 `skills/` 下的目录复制或链接至 `~/.agents/skills/`（及各工具对应的 `skills/` 目录）即可生效。
