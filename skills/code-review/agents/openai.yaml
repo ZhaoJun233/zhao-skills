@@ -1,0 +1,3 @@
+interface:
+  display_name: "Code Review"
+  short_description: "Read-only two-axis PR review with over-design and stop-loss gates"

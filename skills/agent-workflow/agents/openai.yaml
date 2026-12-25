@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Workflow"
+  short_description: "Multi-agent workflow for outcome briefs, /goal gates, self-audits, stacked PRs, and AFK queues"
+  default_prompt: "Use $agent-workflow to structure outcome-verified tasks, stacked PRs, AFK merge queues, or production self-audits."

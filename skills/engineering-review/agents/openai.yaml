@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目工程化评审"
+  short_description: "凭证据与反例客观评审工程质量，支持独立问答报告、最严档深度审计与可选修复清单"
+  default_prompt: "使用 $engineering-review 客观评审当前项目，说明项目用途和设计取舍，以问答分析不足并给出改进优先级，将无源码链接的 Markdown 报告保存到项目目录外；如我要求源码级修复清单或最严档审计，再按需补充。"
