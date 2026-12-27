@@ -1,0 +1,4 @@
+interface:
+  display_name: "关键决策记录"
+  short_description: "记录关键决策的依据、备选与后果，核对历史、索引和脱敏，随变更提交并按授权同步"
+  default_prompt: "使用 $decision-record 核对本轮关键决策，记录选择依据、收益、代价、风险缓解和回滚路径，更新索引并机检，按仓库规则与授权提交和推送。"
