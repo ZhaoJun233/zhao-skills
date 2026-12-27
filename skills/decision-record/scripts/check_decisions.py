@@ -23,8 +23,9 @@ SECRET = re.compile(
     r'(?!(?:required|optional|string|boolean|redacted|placeholder)(?![\w./+~-]))[\w./+~-]{8,}', re.I
 )
 SECTIONS = {
+    '问题背景': r'问题背景|背景|问题|现状|\b(?:problem|background|context)\b',
     '结论': r'决策结论|结论|^决策$|^decision(?: taken| outcome)?$',
-    '为什么': r'为什么|为何|理由|决策依据|动机|背景|\b(?:why|rationale|context|motivation)\b',
+    '为什么': r'为什么|为何|理由|决策依据|动机|\b(?:why|rationale|motivation)\b',
     '备选': r'备选|替代方案|候选方案|\b(?:alternatives?|options?)\b',
     '后果': r'后果|影响|\b(?:consequences?|impact)\b',
 }

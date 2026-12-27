@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | [`agent-workflow`](skills/agent-workflow/SKILL.md) | 通用多 Agent 工程工作流 | Outcome + Verify 任务契约、执行深度路由、`/goal` 门禁、运行中纠偏、同线程上线自审、并行 worktree A/B 对比、Stacked PRs / AFK 队列 / 共享环境护栏（`references/pr-and-shared-env.md`）与架构术语索引（`references/architecture-terms.md`） |
 | [`code-review`](skills/code-review/SKILL.md) | 只读双轴 PR / 变更审查 | Standards（仓内规范 + Fowler 坏味道基线 + 反过度设计 6 问/双轨/威胁模型划界）与 Spec（需求还原度）并行只读子代理审查，含根因去重计数与 `Major > 3` / 3 轮修补止损熔断（`references/gate-checklist.md`） |
-| [`decision-record`](skills/decision-record/SKILL.md) | 关键决策记录与入库 | 记录备选方案、决定性理由、收益、代价、风险与回滚路径，保留取代历史，提交前核对索引与脱敏（`scripts/check_decisions.py`） |
+| [`decision-record`](skills/decision-record/SKILL.md) | 关键决策记录与入库 | 记录问题背景、备选方案、决策理由与四维后果（收益、代价、风险与回滚路径），保留取代历史，提交前核对索引与脱敏（`scripts/check_decisions.py`） |
 | [`engineering-review`](skills/engineering-review/SKILL.md) | 整项目工程化客观评审 | 凭证据与反例做架构与可靠性评估；默认输出无源码链接的独立问答报告（配 `scripts/check_report.py` 机检），按需启用最严档（`strictest`）、12 项通用工程基线、大仓并行只读取证、开发侧可勾选修复清单（含 `Excluded` 台账）与贡献归因分析（`references/deep-audit.md`、`references/evidence.md`） |
 
 ## 安装使用
