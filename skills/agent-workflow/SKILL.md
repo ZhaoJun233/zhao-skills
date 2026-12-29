@@ -29,6 +29,7 @@ VERIFY:   [repro -> fix -> re-run repro -> targeted test suite; report commands 
 - State concrete engineering constraints instead of vague quality requests ("make it clean/safe"). When a task spans architecture, API, DB, concurrency, frontend, reliability, security, testing, observability, or delivery, consult [`references/architecture-terms.md`](references/architecture-terms.md) and pick only the 2–5 terms that directly apply.
 - Default implementation guardrails: minimal diff (no drive-by refactors), single source of truth, types/contracts first, pure logic separated from IO, explicit errors (never swallow exceptions), mechanical guards before prose (`compiler > lint > CI > docs`).
 - When diagnosing an unclear issue, state uncertainty explicitly ("help diagnose root cause") instead of prescribing a premature patch.
+- Blocker/bug fix stall guard: record the full failing set each round and track the best score; when a round repeats the same failing set without a new best, pause surface fixes and inspect shared dependencies first.
 
 ## 3. Autonomous `/goal` & render QA loop
 
