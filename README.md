@@ -11,6 +11,7 @@
 | [`decision-record`](skills/decision-record/SKILL.md) | 关键决策记录与入库 | 记录问题背景、备选方案、决策理由与四维后果（收益、代价、风险与回滚路径），保留取代历史，提交前核对索引与脱敏（`scripts/check_decisions.py`） |
 | [`diagnosing-bugs`](skills/diagnosing-bugs/SKILL.md) | 疑难缺陷与性能退化诊断循环 | 构建紧凑红灯反馈回路、最小复现、多假设证伪、带标签埋点、回归测试与**失败集合止损**（同失败集合反复且未刷新最好成绩时先查共同依赖）（`scripts/hitl-loop.template.sh`） |
 | [`engineering-review`](skills/engineering-review/SKILL.md) | 整项目工程化客观评审 | 凭证据与反例做架构与可靠性评估；默认输出无源码链接的独立问答报告（配 `scripts/check_report.py` 机检），按需启用最严档（`strictest`）、12 项通用工程基线、大仓并行只读取证、开发侧可勾选修复清单（含 `Excluded` 台账）与贡献归因分析（`references/deep-audit.md`、`references/evidence.md`） |
+| [`maintain-project-docs`](skills/maintain-project-docs/SKILL.md) | 项目文档维护 | 按模块精简重复说明，保留业务规则与决策依据，核对实现差异并验证关键约定 |
 
 ## 安装使用
 
@@ -55,12 +56,14 @@ skills/
 │   ├── agents/openai.yaml
 │   └── scripts/
 │       └── hitl-loop.template.sh
-└── engineering-review/
-    ├── SKILL.md
-    ├── agents/openai.yaml
-    ├── references/
-    │   ├── deep-audit.md
-    │   └── evidence.md
-    └── scripts/
-        └── check_report.py
+├── engineering-review/
+│   ├── SKILL.md
+│   ├── agents/openai.yaml
+│   ├── references/
+│   │   ├── deep-audit.md
+│   │   └── evidence.md
+│   └── scripts/
+│       └── check_report.py
+└── maintain-project-docs/
+    └── SKILL.md
 ```
