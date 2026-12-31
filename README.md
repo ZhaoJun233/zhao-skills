@@ -18,13 +18,27 @@
 
 使用 `workbuddy-office` 需自行安装 Windows x64 版 [WorkBuddy](https://www.workbuddy.cn/) 和 [PowerShell 7.2+](https://learn.microsoft.com/powershell/scripting/install/installing-powershell-on-windows)。
 
-### 方式一：使用 `skills` CLI（推荐）
+### 单独安装或下载
+
+复制所需技能的命令，或下载对应的 ZIP。解压后，将同名文件夹整体放入 `~/.agents/skills/` 或工具指定的技能目录，例如 `~/.agents/skills/code-review/SKILL.md`。
+
+| 技能 | 安装命令 | 下载 |
+| --- | --- | --- |
+| `agent-workflow` | `npx skills add ZhaoJun233/zhao-skills --skill agent-workflow` | [下载 ZIP](https://raw.githubusercontent.com/ZhaoJun233/zhao-skills/main/downloads/agent-workflow.zip) |
+| `code-review` | `npx skills add ZhaoJun233/zhao-skills --skill code-review` | [下载 ZIP](https://raw.githubusercontent.com/ZhaoJun233/zhao-skills/main/downloads/code-review.zip) |
+| `decision-record` | `npx skills add ZhaoJun233/zhao-skills --skill decision-record` | [下载 ZIP](https://raw.githubusercontent.com/ZhaoJun233/zhao-skills/main/downloads/decision-record.zip) |
+| `diagnosing-bugs` | `npx skills add ZhaoJun233/zhao-skills --skill diagnosing-bugs` | [下载 ZIP](https://raw.githubusercontent.com/ZhaoJun233/zhao-skills/main/downloads/diagnosing-bugs.zip) |
+| `engineering-review` | `npx skills add ZhaoJun233/zhao-skills --skill engineering-review` | [下载 ZIP](https://raw.githubusercontent.com/ZhaoJun233/zhao-skills/main/downloads/engineering-review.zip) |
+| `maintain-project-docs` | `npx skills add ZhaoJun233/zhao-skills --skill maintain-project-docs` | [下载 ZIP](https://raw.githubusercontent.com/ZhaoJun233/zhao-skills/main/downloads/maintain-project-docs.zip) |
+| `workbuddy-office` | `npx skills add ZhaoJun233/zhao-skills --skill workbuddy-office` | [下载 ZIP](https://raw.githubusercontent.com/ZhaoJun233/zhao-skills/main/downloads/workbuddy-office.zip) |
+
+### 用 CLI 从列表选择技能
 
 ```bash
 npx skills add ZhaoJun233/zhao-skills
 ```
 
-### 方式二：手动克隆并链接到全局目录
+### 手动克隆并链接到全局目录
 
 ```bash
 git clone https://github.com/ZhaoJun233/zhao-skills.git
@@ -73,4 +87,13 @@ skills/
     ├── SKILL.md
     └── scripts/
         └── Invoke-WorkBuddyOffice.ps1
+```
+
+## 更新下载包
+
+在仓库根目录运行以下命令，将 `name` 改为目标技能名。命令从 `HEAD` 读取已提交的技能文件。
+
+```bash
+name=code-review
+git archive --format=zip --mtime=2000-01-01T00:00:00Z -o "downloads/$name.zip" HEAD:skills "$name"
 ```
